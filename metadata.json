@@ -1,0 +1,5 @@
+{
+  "name": "Brutal Kings: An Audio History",
+  "description": "An immersive web application that narrates the chilling stories of history's most brutal kings, featuring Text-to-Speech functionality powered by the Gemini API.",
+  "requestFramePermissions": []
+}
